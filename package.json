@@ -1,0 +1,27 @@
+{
+  "name": "startup-benefits-platform",
+  "version": "1.0.0",
+  "description": "A full-stack platform for startup founders to discover and claim exclusive deals and benefits",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:dev": "cd frontend && npm run dev",
+    "backend:start": "cd backend && npm start",
+    "frontend:start": "cd frontend && npm start",
+    "backend:install": "cd backend && npm install",
+    "frontend:install": "cd frontend && npm install --legacy-peer-deps",
+    "install:all": "npm run backend:install && npm run frontend:install",
+    "build": "npm run frontend:build",
+    "frontend:build": "cd frontend && npm run build",
+    "seed": "cd backend && node scripts/seedDeals.js",
+    "test:api": "node test-api.js",
+    "setup": "node setup.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": ["startup", "benefits", "deals", "partnerships", "nextjs", "nodejs"],
+  "author": "Your Name",
+  "license": "MIT"
+}
